@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Index - Yummy Bootstrap Template</title>
+  <title>lOVE TO EAT</title>
   <meta name="description" content="">
   <meta name="keywords" content="">
 
@@ -42,28 +42,34 @@
     <div class="container position-relative d-flex align-items-center justify-content-between">
 
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.png" alt=""> -->
-        <h1 class="sitename">Love To Eat</h1>
-        <span>.</span>
+        <!-- Logo Image -->
+        <img src="frontend_assets/design_assets/assets/img/logo/logo design.png" alt="Love To Eat Logo">
+
+        <!-- Logo Text -->
+        <!--<h1 class="sitename ms-2 mb-0">Love To Eat</h1>-->
+
+        <!-- Decoration Dot -->
+        <span class="dot ms-1">......</span>
       </a>
+
 
       <nav id="navmenu" class="navmenu">
         <ul>
           <li><a href="#hero" class="active">Home<br></a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#menu">Menu</a></li>
           <li><a href="#events">Events</a></li>
           <li><a href="#chefs">Chefs</a></li>
           <li><a href="#gallery">Gallery</a></li>
-          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <li><a href="#about">About</a></li>
+          
+          
+          
+          
+          <li class="dropdown"><a href="#"><span>Menu</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
             <ul>
-              <li><a href="#">Dropdown 1</a></li>
-              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              
+              
                 <ul>
-                  <li><a href="#">Deep Dropdown 1</a></li>
-                  <li><a href="#">Deep Dropdown 2</a></li>
-                  <li><a href="#">Deep Dropdown 3</a></li>
+                  
                   <li><a href="#">Deep Dropdown 4</a></li>
                   <li><a href="#">Deep Dropdown 5</a></li>
                 </ul>
@@ -116,7 +122,20 @@
                   </li>
               @endguest
           </ul>
-              <a class="btn btn-outline-dark" href="{{ route('cartpage') }}">
+          <style>
+          .btn-outline-pink {
+          color: #f52f6a;
+          border: 1px solid #f52f6a;
+          }
+          .btn-outline-pink:hover {
+          background-color: #f52f6a;
+          color: #faeff2e1;
+          }
+          </style>
+
+         
+          
+              <a class="btn btn-outline-pink"href="{{ route('cartpage') }}">
                 <i class="bi-cart-fill me-1"></i>
                   Cart
                   <span class="badge bg-danger text-white ms-1 rounded-pill" id="cart-count">0</span>

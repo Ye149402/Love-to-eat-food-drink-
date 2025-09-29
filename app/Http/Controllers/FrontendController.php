@@ -15,7 +15,7 @@ class FrontendController extends Controller
 
      public function detail($id)
     {
-        $item= item::find($id);
+        $item= Item::find($id);
         return view('frontend.ui.detailpage', compact('item'));
     }
      public function cart()
@@ -23,11 +23,5 @@ class FrontendController extends Controller
         
         return view('frontend.ui.cartpage');
     }
-    public function menu()
-    {
-        // eager load to reduce queries
-        $categories = Category::with('items')->get();
-
-        return view('frontend.menu', compact('categories'));
-    }
+    
     }

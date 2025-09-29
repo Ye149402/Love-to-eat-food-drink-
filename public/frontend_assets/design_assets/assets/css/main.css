@@ -234,8 +234,8 @@ h6 {
 }
 
 .header .logo img {
-  max-height: 36px;
-  margin-right: 8px;
+  max-height: 100px;
+  margin-right: 50px;
 }
 
 .header .logo h1 {
@@ -1647,6 +1647,26 @@ section,
 .contact .php-email-form button[type=submit]:hover {
   background: color-mix(in srgb, var(--accent-color), transparent 20%);
 }
+:root {
+  --theme-color: #f52f6a;  /* Logo အရောင်နဲ့လိုက်အောင်ထား */
+}
+
+.logo img {
+  max-height: 50px; /* Logo အရွယ်ထိန်း */
+}
+
+.logo .sitename {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--theme-color); /* Logo color နဲ့လိုက် */
+}
+
+.logo .dot {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--theme-color); /* Logo color နဲ့လိုက် */
+}
+
 
 /*--------------------------------------------------------------
 # Starter Section Section
